@@ -20,6 +20,7 @@ latest_posts:
 ---
 
 <style>
+  .post-title .font-weight-bold, .navbar-brand .font-weight-bold { font-weight: inherit !important; }
   .post-header { text-align: center; }
   .post article { max-width: 680px; margin: 0 auto; }
   .post .profile { float: none !important; width: 220px; margin: 0 auto 2rem; }
