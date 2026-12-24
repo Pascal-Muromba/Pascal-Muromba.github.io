@@ -1,0 +1,32 @@
+<style>
+  body { overflow-x: clip; }
+  .navbar { background-color: #3f4245 !important; border-bottom: 0 !important; opacity: 1 !important; }
+  .navbar .container { max-width: none; padding-left: 2rem; padding-right: 2rem; }
+  .navbar a, .navbar a span, .navbar button, .navbar button *, .navbar .nav-link, .navbar i, .navbar i::before, .navbar svg { color: #fff !important; }
+  .navbar .nav-item.active .nav-link { font-weight: 700; }
+  .navbar .icon-bar { background-color: #fff !important; }
+  .navbar-brand { font-weight: 700 !important; }
+  .navbar-brand .font-weight-bold { font-weight: 300 !important; }
+  html body .container.mt-5[role="main"] { margin-top: 0 !important; }
+  .post-header { display: none; }
+  .hero {
+    position: relative; width: 100vw; margin-left: calc(50% - 50vw); margin-bottom: 3rem;
+    height: clamp(220px, 42vh, 440px); display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.32), rgba(0, 0, 0, 0.32)), url("{{ '/assets/img/banner.jpg' | relative_url }}") center 62% / cover;
+  }
+  .hero h1 { margin: 0; padding: 0 1rem; color: #fff; font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 300; text-align: center; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.5); }
+  .hero h1 b { font-weight: 700; }
+  .two-col { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: start; }
+  .portrait { width: 220px; height: 220px; border-radius: 50%; margin: 0 auto; display: block; }
+  .map { width: 100%; height: 360px; border: 0; }
+  .site-links { display: flex; justify-content: center; gap: 1.75rem; margin: 3.5rem 0 5rem; font-size: 2.2rem; }
+  .site-links a { color: var(--global-text-color); }
+  @media (min-width: 768px) {
+    .hero { margin-bottom: 3.5rem; }
+    .about-cols { grid-template-columns: 260px 1fr; gap: 3.5rem; }
+    .about-cols .portrait { width: 260px; height: 260px; }
+    .about-cols p { text-align: justify; }
+    .contact-cols { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  }
+</style>
+<div class="hero"><h1>{{ include.title }}</h1></div>
