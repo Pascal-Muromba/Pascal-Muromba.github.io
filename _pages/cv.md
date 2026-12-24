@@ -7,7 +7,8 @@ nav_order: 2
 ---
 
 <style>
-  .navbar-brand .font-weight-bold { font-weight: inherit !important; }
+  .navbar-brand { font-weight: 700 !important; }
+  .navbar-brand .font-weight-bold { font-weight: 300 !important; }
 </style>
 
 [Download my CV (PDF)]({{ '/assets/pdf/Pascal_Muromba_CV.pdf' | relative_url }})

@@ -7,7 +7,8 @@ nav_order: 1
 ---
 
 <style>
-  .navbar-brand .font-weight-bold { font-weight: inherit !important; }
+  .navbar-brand { font-weight: 700 !important; }
+  .navbar-brand .font-weight-bold { font-weight: 300 !important; }
 </style>
 
 ## Work in progress
@@ -15,8 +16,6 @@ nav_order: 1
 Muromba, P., Wei, J., Magezi, E. F., & Fuyuki, K. Women's household decision-making and children's educational progression: Evidence from rural Zimbabwe. Under review.
 
 <img src="{{ '/assets/img/manuscript_page1.png' | relative_url }}" alt="First page of the paper on women's household decision-making and children's educational progression" style="width: 100%; max-width: 420px; border: 1px solid #999;" data-zoomable>
-
-Muromba, P., Keeni, M., & Fuyuki, K. Rice supply shocks and university student consumption patterns in Japan. Accepted with minor revisions.
 
 ## Published
 
