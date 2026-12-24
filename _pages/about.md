@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: PhD Student, School of International Development and Global Studies, University of Ottawa
+subtitle:
 
 profile:
   align: right
