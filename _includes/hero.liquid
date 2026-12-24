@@ -8,22 +8,23 @@
   .navbar-brand { font-weight: 700 !important; }
   .navbar-brand .font-weight-bold { font-weight: 300 !important; }
   .post-header { display: none; }
+  footer .container { text-align: center; }
   .hero {
-    position: relative; width: 100vw; margin-top: -3rem; margin-left: calc(50% - 50vw); margin-bottom: 3rem;
-    height: clamp(260px, 56vh, 620px); display: flex; align-items: center; justify-content: center;
-    background: linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.18)), url("{{ '/assets/img/banner_fields.jpg' | relative_url }}") 70% 10% / cover;
+    position: relative; width: 100vw; margin-top: -3rem; margin-left: calc(50% - 50vw); margin-bottom: 2rem;
+    height: clamp(180px, 31vh, 340px); display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.18)), url("{{ '/assets/img/banner_fields.jpg' | relative_url }}") 70% 24% / cover;
   }
   .hero h1 { margin: 0; padding: 0 1rem; color: #fff; font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 300; text-align: center; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.65); }
   .hero h1 b { font-weight: 700; }
   .two-col { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: start; }
   .portrait { width: 220px; height: 220px; border-radius: 50%; margin: 0 auto; display: block; }
-  .map { width: 100%; height: 360px; border: 0; }
-  .site-links { display: flex; justify-content: center; gap: 1.75rem; margin: 3.5rem 0 5rem; font-size: 2.2rem; }
+  .map { width: 100%; height: 300px; border: 0; }
+  .site-links { display: flex; justify-content: center; gap: 1.75rem; margin: 2rem 0 2.5rem; font-size: 2.2rem; }
   .site-links a { color: var(--global-text-color); }
   @media (min-width: 768px) {
-    .hero { margin-bottom: 3.5rem; }
-    .about-cols { grid-template-columns: 260px 1fr; gap: 3.5rem; }
-    .about-cols .portrait { width: 260px; height: 260px; }
+    .hero { margin-bottom: 2.25rem; }
+    .about-cols { grid-template-columns: 230px 1fr; gap: 3rem; }
+    .about-cols .portrait { width: 230px; height: 230px; }
     .about-cols p { text-align: justify; }
     .contact-cols { grid-template-columns: 1fr 1fr; gap: 3rem; }
   }
