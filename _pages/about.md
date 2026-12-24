@@ -19,10 +19,8 @@ latest_posts:
   enabled: false
 ---
 
-I am a PhD student in International Development at the University of Ottawa, in the School of International Development and Global Studies. I am supervised by Professor Joshua Ramisch and Professor Chris Huggins.
+I am a doctoral researcher in the International Development program at the School of International Development and Global Studies at the University of Ottawa, Canada. My research examines whether, and under what conditions, mobile phones and mobile money — new resources and among the first modern digital technologies in rural Southern Africa — are improving livelihoods, such as farming practices, financial management, and off-farm activities, across diverse genders, socioeconomic classes, and household structures. I conduct this analysis using Kabeer's framework of resources, agency, and achievements. My methodology includes household surveys, interviews, and datasets, employing econometric techniques for analysis.
 
-My doctoral research examines the adoption of digital and mobile technology among smallholder farmers in Zimbabwe. I am interested in how gender shapes access to and use of these technologies, and what adoption means for sustainable intensification. I also work on women's household decision-making and children's education in Zimbabwe, using Demographic and Health Survey data.
+I also have broad research interests in educational development in rural Africa.
 
-Before coming to Ottawa, I completed a Master of Agricultural Science at Tohoku University in Japan, in the International Development Studies Laboratory. I hold a bachelor's degree in innovation and economics from Ritsumeikan Asia Pacific University. I have also taught IB Mathematics: Analysis and Approaches HL at a secondary school in Sendai.
-
-I speak English, Japanese and Shona.
+I hold a Master of Agricultural Science (Agricultural Economics) from Tohoku University and a BBA in Innovation and Economics from Ritsumeikan Asia Pacific University, both in Japan.
